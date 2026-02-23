@@ -56,6 +56,16 @@ export default defineConfig({
 		starlight({
 			title: 'GitHub Agentic Workflows',
 			description: 'Write agentic workflows in natural language using markdown files and run them as GitHub Actions workflows.',
+			locales: {
+				root: {
+					label: 'English',
+					lang: 'en',
+				},
+				ja: {
+					label: '日本語',
+					lang: 'ja',
+				},
+			},
 			favicon: '/favicon.svg',
 			logo: {
 				src: './src/assets/agentic-workflow.svg',
